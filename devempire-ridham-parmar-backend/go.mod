@@ -1,6 +1,6 @@
 module github.com/Improwised/devempire-ridham-parmar-backend
 
-go 1.21
+go 1.22
 
 require (
 	clevergo.tech/jsend v1.1.3
@@ -32,7 +32,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.2.0 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
