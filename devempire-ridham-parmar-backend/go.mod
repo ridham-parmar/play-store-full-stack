@@ -1,6 +1,6 @@
 module github.com/Improwised/devempire-ridham-parmar-backend
 
-go 1.21
+go 1.25.0
 
 require (
 	clevergo.tech/jsend v1.1.3
@@ -27,7 +27,7 @@ require (
 	github.com/stretchr/testify v1.8.4
 	go.uber.org/zap v1.24.0
 	golang.org/x/crypto v0.17.0
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 	gopkg.in/go-playground/validator.v9 v9.31.0
 )
 
